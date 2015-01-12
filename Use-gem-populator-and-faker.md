@@ -1,0 +1,1 @@
+http://railscasts.com/episodes/126-populating-a-database?view=comments
